@@ -24,6 +24,11 @@ public class Order
 
     public DateTime CreatedDate { get; set; }
 
+        // Stripe payment fields
+    public string? StripeSessionId { get; set; }
+    public string? StripePaymentIntentId { get; set; }
+
+
     public DateTime? CompletedDate { get; set; }
 
     // Navigation property - one order has many order items
